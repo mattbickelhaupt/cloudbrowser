@@ -94,6 +94,12 @@ variable "schedule_expression" {
   default     = "cron(0 8 * * ? *)"
 }
 
+variable "schedule_enabled" {
+  description = "Whether the EventBridge schedule is active. Set to false to pause scheduled runs without destroying any resources."
+  type        = bool
+  default     = true
+}
+
 variable "schedule_timezone" {
   description = "IANA timezone for the EventBridge schedule (e.g. 'America/Chicago')."
   type        = string
