@@ -98,6 +98,7 @@ module "cloudbrowser" {
 | `max_log_events_per_group` | `number` | no | `500` | Max log events fetched per log group |
 | `schedule_expression` | `string` | no | `"cron(0 8 * * ? *)"` | EventBridge cron or rate expression |
 | `schedule_timezone` | `string` | no | `"UTC"` | IANA timezone for the schedule |
+| `schedule_enabled` | `bool` | no | `true` | Set to `false` to pause scheduled runs without destroying resources |
 | `lambda_timeout` | `number` | no | `300` | Lambda timeout in seconds |
 | `lambda_memory_mb` | `number` | no | `512` | Lambda memory in MB |
 | `tags` | `map(string)` | no | `{}` | Additional tags applied to all resources |

@@ -3,7 +3,7 @@ resource "aws_scheduler_schedule" "cloudbrowser" {
   description                  = "Triggers CloudBrowser log analysis for ${var.name}"
   schedule_expression          = var.schedule_expression
   schedule_expression_timezone = var.schedule_timezone
-  state                        = "ENABLED"
+  state                        = var.schedule_enabled ? "ENABLED" : "DISABLED"
 
   flexible_time_window {
     mode                      = "FLEXIBLE"
